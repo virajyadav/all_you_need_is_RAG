@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+env/
+
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+data/vector_store/
+data/pdf/*.pdf
+
+*.log
+.DS_Store
